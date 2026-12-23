@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "slug": "us-saint-omer-racing-besancon",
+      "thumb": "assets/images/thumbs/matchday/us-saint-omer-racing-besancon.webp",
+      "alt": "US Saint-Omer - Racing Besançon",
+      "label": "Photo sportive",
+      "title": "US Saint-Omer\n- Racing Besançon",
+      "meta": "Coupe de France · Voir le match ↗",
+      "category": "match"
+    },
+    {
+      "slug": "rc-calais-omf",
+      "thumb": "assets/images/thumbs/matchday/rc-calais-omf.webp",
+      "alt": "RC Calais - OMF",
+      "label": "Client · OMF",
+      "title": "RC Calais\n- OMF",
+      "meta": "Championnat R1 · Voir le match ↗",
+      "category": "match",
+      "client": "omf"
+    },
+    {
       "slug": "us-boulogne-us-gravelines",
       "thumb": "assets/images/thumbs/matchday/us-boulogne-us-gravelines.webp",
       "alt": "US Boulogne - US Gravelines",
